@@ -15,7 +15,7 @@ superuser: false
 
 # Role/position
 role: "PhD Student"
-redirect_url: "https://www.linkedin.com/in/xiangyushi"
+redirect_url: "https://scholar.google.com.au/citations?user=hjp3bMYAAAAJ&hl=en"
 # Organizations/Affiliations
 organizations:
 - name: University of Adelaide
