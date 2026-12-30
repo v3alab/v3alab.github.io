@@ -22,7 +22,7 @@ date_format = "2006-01"
 
 
   [[experience]]
-  title = "Two Papers are accepted by AAAI 2027"
+  title = "Two Papers are accepted by ICLR 2027"
   company = ""
   company_url = ""
   location = ""
@@ -32,7 +32,7 @@ date_format = "2006-01"
 """
 
   [[experience]]
-  title = "Two Papers are accepted by ICLR 2027"
+  title = "Two Papers are accepted by AAAI 2027"
   company = ""
   company_url = ""
   location = ""
